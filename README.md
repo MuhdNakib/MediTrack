@@ -95,4 +95,107 @@ Administrators can manage clinic staff, doctor information, doctor schedules, ap
 ![Admin Dashboard](assets/images/admin_dashboard.png)
 
 
+---
+
+## Database Structure
+
+MediTrack uses a centralized MySQL database consisting of nine related tables to manage user accounts, patient information, appointments, doctor schedules, queue operations, notifications, visit history, and password reset requests.
+
+### Entity Relationship Diagram (ERD)
+
+The following diagram illustrates the database entities and their relationships.
+
+```mermaid
+erDiagram
+    USER ||--o| PATIENT : has
+    USER ||--o{ NOTIFICATION : receives
+    USER ||--o{ PASSWORD_RESET_TOKENS : requests
+
+    PATIENT ||--o{ APPOINTMENT : books
+    DOCTOR ||--o{ APPOINTMENT : assigned
+    DOCTOR ||--o{ DOCTOR_SCHEDULE : has
+
+    APPOINTMENT ||--o| QUEUE : generates
+    APPOINTMENT ||--o| VISIT_HISTORY : records
+
+    USER {
+        int user_id PK
+        string full_name
+        string email UK
+        string password_hash
+        string phone_number
+        string role
+        string account_status
+    }
+
+    PATIENT {
+        int patient_id PK
+        int user_id FK
+        date date_of_birth
+        string gender
+        string address
+    }
+
+    DOCTOR {
+        int doctor_id PK
+        string doctor_name
+        string specialization
+        string doctor_status
+    }
+
+    DOCTOR_SCHEDULE {
+        int schedule_id PK
+        int doctor_id FK
+        date available_date
+        time start_time
+        time end_time
+        string schedule_status
+    }
+
+    APPOINTMENT {
+        int appointment_id PK
+        int patient_id FK
+        int doctor_id FK
+        date appointment_date
+        time appointment_time
+        string appointment_status
+        datetime created_at
+    }
+
+    QUEUE {
+        int queue_id PK
+        int appointment_id FK
+        date queue_date
+        int queue_number
+        time check_in_time
+        string queue_status
+        time called_time
+        time completed_time
+    }
+
+    NOTIFICATION {
+        int notification_id PK
+        int user_id FK
+        string message
+        string notification_type
+        datetime sent_at
+        string read_status
+    }
+
+    VISIT_HISTORY {
+        int visit_id PK
+        int appointment_id FK
+        date visit_date
+        string visit_status
+    }
+
+    PASSWORD_RESET_TOKENS {
+        int reset_id PK
+        int user_id FK
+        string token_hash
+        datetime expires_at
+        datetime created_at
+    }
+```
+
 
