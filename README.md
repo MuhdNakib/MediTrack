@@ -47,7 +47,7 @@ Installation and Setup
 2. Clone or download this repository into the Laragon `www` directory.
 3. Create a MySQL database named `meditrack`.
 4. Import `database/meditrack.sql` using phpMyAdmin.
-5. Configure the local database connection using `config/database.php`.
+5. Copy `config/database.example.php` and rename the copy to `database.php`. Update the database credentials in the new file.
 6. Create the private AI configuration file `config/ai_secret.php` and configure your Gemini API key.
 7. Open the system through your local browser:
 
