@@ -41,6 +41,29 @@ Technologies Used
 - phpMyAdmin
 - Google Gemini API
 
+System Requirements
+
+Before installing MediTrack, ensure that your computer meets the following requirements:
+
+Software Requirements
+- Windows 10 or Windows 11
+- Laragon (Apache and MySQL)
+- PHP 8.0 or later
+- MySQL Database
+- phpMyAdmin
+- Modern web browser (Google Chrome, Microsoft Edge, or Firefox)
+- Visual Studio Code (recommended)
+
+API Requirements
+- Google Gemini API key for the AI Assistant feature
+- Internet connection for AI Assistant functionality
+
+Project Dependencies
+- PHP for server-side development
+- MySQL for database management
+- HTML5, CSS3, and JavaScript for the user interface
+- Bootstrap for responsive interface components
+
 Installation and Setup
 
 1. Install Laragon and start Apache and MySQL.
