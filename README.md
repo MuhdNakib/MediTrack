@@ -6,6 +6,25 @@ MediTrack is a web-based system designed to help clinics manage patient appointm
 
 ## System Features
 
+## Demo Access
+
+MediTrack provides a centralized login page with role-based access control (RBAC).
+
+Users are redirected to their respective dashboards based on their assigned roles.
+
+### Available User Roles
+
+| Role | Portal |
+|---|---|
+| Patient | Patient Dashboard |
+| Clinic Staff | Clinic Staff Dashboard |
+| Admin | Admin Dashboard |
+
+**Login URL:** `http://localhost/meditrack/login.php`
+
+Demo accounts can be created or configured locally for testing purposes.
+
+
 ## 1. Patient Portal
 - Patient registration and login.
 - Online appointment booking.
