@@ -70,4 +70,29 @@ Development Environment: Localhost using Laragon
 
 Database: MySQL
 
+---
+
+System Interface Preview
+
+MediTrack provides three dedicated portals for different user roles.
+
+1. Patient Portal
+
+Patients can book appointments, monitor queue status, review visit history, receive notifications, and access the AI Assistant.
+
+![Patient Dashboard](assets/images/patient_dashboard.png)
+
+2. Clinic Staff Portal
+
+Clinic staff can manage patient information, appointments, patient check-ins, queue operations, and notifications.
+
+![Clinic Staff Dashboard](assets/images/staff_dashboard.png)
+
+3. Admin Portal
+
+Administrators can manage clinic staff, doctor information, doctor schedules, appointments, and reports.
+
+![Admin Dashboard](assets/images/admin_dashboard.png)
+
+
 
