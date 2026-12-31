@@ -1,0 +1,13 @@
+# Private API credentials
+/config/ai_secret.php
+
+# Local environment files
+.env
+.env.*
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+
+# Local database configuration
+/config/database.php
